@@ -33,6 +33,7 @@ Procedure
 ________________________________________
 Observation
 
+<img width="1535" height="862" alt="image" src="https://github.com/user-attachments/assets/9cbc5023-9365-4231-96a6-542288f24f68" />
 
 
 
